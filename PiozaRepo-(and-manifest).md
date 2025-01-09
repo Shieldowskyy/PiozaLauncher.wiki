@@ -77,6 +77,9 @@ The structure must adhere to the format specified in the repository manifest (`g
 ### Important!
 Web server hosting repo **must** support Content-Length header to calculate required disk space while downloading!
 
+### Testing repo
+You can test if your repo is working by opening console (click ` key) and typing ``setrepo https://yourrepo.com/games.json`` command.
+
 ### Summary
 
 For PiozaRepo to function correctly:
