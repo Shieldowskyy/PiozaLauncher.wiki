@@ -1,4 +1,6 @@
-# PiozaRepo
+# PiozaRepo (and manifest)
+![image](https://github.com/user-attachments/assets/c5623502-8941-48de-93f8-a0d5eacd7894)
+
 
 **Overview**\
 PiozaRepo is a repository of files hosted on a network-based file server. It serves as a backend for the Pioza Game Launcher, providing access to a list of games, binary files, and multimedia metadata.
