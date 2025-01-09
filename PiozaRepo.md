@@ -86,3 +86,5 @@ For PiozaRepo to function correctly:
 
 
 This setup ensures that repo will be correctly recognized by launcher and games would be shown to end user.
+![image](https://github.com/user-attachments/assets/1314b176-f706-427d-9c4e-5f016a4ce827)
+![image](https://github.com/user-attachments/assets/8263a6d7-ed9f-4b6a-9737-13e95b23f9f8)
