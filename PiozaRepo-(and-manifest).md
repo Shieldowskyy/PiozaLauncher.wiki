@@ -58,8 +58,8 @@ The structure must adhere to the format specified in the repository manifest (`g
 
    - **`Windows.zip`**: The main game archive for Windows. The `.zip` file must be compressed using the Deflate method and should not contain an additional subfolder inside.
    - **`version.txt`**: Specifies the current game version for update checks.
-   - **`meta`**\*\* Folder\*\*: Contains game metadata:
-     - `screens/`: Folder with screenshots (`screen0.jpg`, `screen1.jpg`, etc.).
+   - `meta` **Folder**: Contains game metadata:
+     - `screens`: **Folder** with screenshots (`screen0.jpg`, `screen1.jpg`, etc.).
      - `background.jpg`: Main background image.
      - `icon.jpg`: Main game icon.
      - `effect.mp3` (optional): Audio effect when selecting the game in the launcher.
@@ -78,8 +78,8 @@ The structure must adhere to the format specified in the repository manifest (`g
 Web server hosting repo **must** support Content-Length header to calculate required disk space while downloading!
 
 ### Testing repo
-You can test if your repo is working by opening console (click ` key) and typing ``setrepo https://yourrepo.com/games.json`` command.
-Repo refresh can be forced by command ``refreshmeta``
+You can test if your repo is working by opening console (click **tylda** key) and typing `setrepo https://yourrepo.com/games.json` command.\
+Repo refresh can be forced by `refreshmeta` command.
 
 ### Summary
 
