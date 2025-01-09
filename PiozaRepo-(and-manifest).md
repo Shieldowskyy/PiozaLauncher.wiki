@@ -79,6 +79,7 @@ Web server hosting repo **must** support Content-Length header to calculate requ
 
 ### Testing repo
 You can test if your repo is working by opening console (click ` key) and typing ``setrepo https://yourrepo.com/games.json`` command.
+Repo refresh can be forced by command ``refreshmeta``
 
 ### Summary
 
