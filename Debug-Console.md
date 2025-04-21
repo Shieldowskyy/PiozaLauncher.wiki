@@ -1,4 +1,7 @@
 ## Debug Console
+![obraz](https://github.com/user-attachments/assets/eb15c85c-7924-4e8c-b9fd-c47252c96b7c)
+
+
 
 The **Debug Console** is a widget that allows you to execute various commands. These commands are mainly used for quickly testing new features before they are fully implemented in the user interface. It also displays logs, including errors, warnings, and debug information, especially useful during the testing of specific features.
 
