@@ -33,7 +33,7 @@ Contains:
 
 ## Game Manifest
 
-**Game Manifest** must follow this directory structure:
+**Game Manifest** must follow specified directory structure
 
 ### Example Structure
 
@@ -54,7 +54,7 @@ Example PixelRunner game repository can be found at:
     - `screen1.jpg`
     - `screen2.jpg`
     - ...
-- **`Platform.zip`** - e.g., `Windows.zip`, file containing game files with `version.txt` in root directory (for launcher to get info about downloaded version of the game)
+- **`Platform.zip`** - e.g., `Windows.zip`, file containing game files with `version.txt` in root directory (for launcher to get info about downloaded version of the game). If your game does not support Linux, you can just symlink Windows.zip to Linux.zip on webserver and launcher will automatically handle this situation.
 - **`version.txt`** - file containing latest game version to inform launcher if `Platform.zip` file needs to be downloaded. Must contain only int values! Not: `1.0.0` but rather `100`
 
 ### game.json Structure
@@ -108,6 +108,25 @@ Example PixelRunner game repository can be found at:
         }
     }
 ]
+```
+
+Example ready to publish tree of PixelRunner game repo:
+
+```
+├── game.json
+├── Linux.zip
+├── meta
+│   ├── background.jpg
+│   ├── effect.mp3
+│   ├── icon.jpg
+│   └── screens
+│       ├── screen0.jpg
+│       ├── screen1.jpg
+│       ├── screen2.jpg
+│       ├── screen3.jpg
+│       └── screen4.jpg
+├── version.txt
+└── Windows.zip
 ```
 
 ### Important Notes
