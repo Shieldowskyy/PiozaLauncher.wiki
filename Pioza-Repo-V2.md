@@ -129,4 +129,4 @@ In the repository **Tools** folder you can find the **Pioza Repo Manifest Creato
 
 In the same folder you can find the **Pioza Game Manifest Creator** app. It will help you maintain a game repository.
 
-<img width="1123" height="906" alt="obraz" src="https://github.com/user-attachments/assets/9dd46e2d-8c29-45a6-ab1e-b8bf02a5d46a" />
+<img width="1189" height="910" alt="obraz" src="https://github.com/user-attachments/assets/f478d7bd-1cd3-450c-9e58-6591e3f90ac2" />
