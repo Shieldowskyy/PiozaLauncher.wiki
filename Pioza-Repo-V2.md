@@ -122,7 +122,7 @@ Example PixelRunner game repository can be found at:
 
 In the repository **Tools** folder you can find the **Pioza Repo Manifest Creator** app. It contains a GUI which validates JSON structure and helps maintain existing `reponame.json` files.
 
-<img width="1022" height="660" alt="obraz" src="https://github.com/user-attachments/assets/f694c6a1-7030-4c9e-ab57-0eca1452bf82" />
+<img alt="obraz" src="https://github.com/user-attachments/assets/f694c6a1-7030-4c9e-ab57-0eca1452bf82" />
 
 
 ### Pioza Game Manifest Creator
