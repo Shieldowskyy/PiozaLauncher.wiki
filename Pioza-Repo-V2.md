@@ -1,0 +1,132 @@
+# Pioza Repo V2
+
+**Pioza Repo V2** is a web-hosted directory containing a required manifest, media and game files. It contains a required set of files for the launcher to recognize.
+
+## Repository Manifest
+
+Example Repo V2 JSON can be found at:
+https://storage.shieldowskyy.pl/cdn/v2/shipping/games.json
+
+Contains:
+- `games.json` - file with repo metadata and links to games repositories
+
+> **Note:** Square brackets are important!
+
+```json
+[
+    {
+        "Name": "shipping",
+        "ManifestName": "Pioza Manifest",
+        "ManifestDesc": "A default Pioza Launcher Manifest.",
+        "ManifestVersion": 2,
+        "MinSupportedVersion": 70,
+        "GamesURLs": {
+            "PixelRunner": "https://storage.shieldowskyy.pl/cdn/PixelRunner/",
+            "FlipFlopDrift": "https://storage.shieldowskyy.pl/cdn/FlipFlopDrift/"
+        },
+        "customMeta": {
+            "": ""
+        }
+    }
+]
+```
+
+## Game Manifest
+
+**Game Manifest** must follow this directory structure:
+
+### Example Structure
+
+Example PixelRunner game repository can be found at:
+- Repository: https://storage.shieldowskyy.pl/cdn/PixelRunner/
+- Windows build: https://storage.shieldowskyy.pl/cdn/PixelRunner/Windows.zip
+
+### Required Files
+
+- **`game.json`** - (NAME MUST ALWAYS BE `game.json`) contains all game text metadata and required game startup commands + localized name and description
+- **`meta/`** directory containing:
+  - **`icon.jpg`** - game icon 512x512px
+  - **`background.jpg`** - main game background in main panel 16:9 (preferably 1080p)
+  - **`effect.mp3`** (optional) - short sound effect when game selected in UI (192kbps or more)
+  - **`theme.mp3`** (optional) - background music when game selected in UI (192kbps or more)
+  - **`screens/`** directory containing:
+    - `screen0.jpg`
+    - `screen1.jpg`
+    - `screen2.jpg`
+    - ...
+- **`Platform.zip`** - e.g., `Windows.zip`, file containing game files with `version.txt` in root directory (for launcher to get info about downloaded version of the game)
+- **`version.txt`** - file containing latest game version to inform launcher if `Platform.zip` file needs to be downloaded. Must contain only int values! Not: `1.0.0` but rather `100`
+
+### game.json Structure
+
+```json
+[
+    {
+        "name": "PixelRunner",
+        "gameID": "PixelRunner",
+        "executableNames": {
+            "Windows": "DSHrunnerGame.exe",
+            "Linux": "DSHrunnerGame.sh"
+        },
+        "exeNamesForTracking": {
+            "Windows": "DSHrunnerGame.exe",
+            "Linux": "DSHrunnerGame-Linux-Shipping"
+        },
+        "gameURLs": {
+            "Windows": "https://storage.shieldowskyy.pl/cdn/PixelRunner/",
+            "Linux": "https://storage.shieldowskyy.pl/cdn/PixelRunner/"
+        },
+        "gameTitle": {
+            "en": "PixelRunner: Oldschool Edition",
+            "pl": "PixelRunner: Oldschool Edition"
+        },
+        "devName": {
+            "en": "DashoGames",
+            "pl": "DashoGames"
+        },
+        "description": {
+            "en": "Immerse yourself in the rhythm of stunning music during an endless run to glory! Compete with friends for the top spot and collect all achievements. Gather a full collection of skins and music packs to spice up your adventure. Unlock new maps and explore fresh locations.\\nYou can do all of this in PixelRunner!\\n\\nThis game uses the Unreal Engine 5.\\n\\nUnreal Engine is a trademark or registered trademark of Epic Games, Inc.",
+            "pl": "Zatop się w rytm oszałamiającej muzyki podczas niekończącego się biegu ku chwale! Rywalizuj z przyjaciółmi w walce o pierwsze miejsce i zbieraj wszystkie osiągnięcia. Zbierz całą kolekcję skórek i pakietów muzycznych, aby urozmaicić swoją przygodę. Odblokuj nowe mapy i przemierzaj nowe lokacje.\\nTo wszystko możesz zrobić w PixelRunner!\\n\\nTa gra wykorzystuje silnik Unreal Engine 5.\\n\\nUnreal Engine jest zastrzeżonym znakiem towarowym firmy Epic Games, Inc."
+        },
+        "changelog": {
+            "en": "PixelRunner: Oldschool Edition!\\nChanges:\\n- Added new DSH Crew skin pack",
+            "pl": "PixelRunner: Oldschool Edition!\\n Zmiany:\\n- Dodano nowy pakiet skinów EkipyDSH"
+        },
+        "supportedPlatforms": [
+            "Windows",
+            "Linux"
+        ],
+        "minimumReqs": {
+            "en": "Operating System: Windows 10 64-bit (version 1703 or newer)\\nProcessor: Quad-core Intel or AMD at 2.5 GHz or higher\\nRAM: 8 GB\\nGraphics Card: DirectX 11 compatible",
+            "pl": "System operacyjny: Windows 10 64-bit (wersja 1703 lub nowsza)\\nProcesor: Czterordzeniowy Intel lub AMD o taktowaniu 2,5 GHz lub wyższym\\nPamięć RAM: 8 GB\\nKarta graficzna: Kompatybilna z DirectX 11"
+        },
+        "videoURLs": [
+            "https://www.youtube.com/embed/171q3Lp11Zk"
+        ],
+        "customMeta": {
+            "": ""
+        }
+    }
+]
+```
+
+### Important Notes
+
+- **gameURLs**: `Platform.zip` files can be hosted somewhere else if you want to host metadata on something like Cloudflare Pages (which limits max filesize to 25MB)
+- **New lines**: For new lines in description, changelog and requirements, please use `\\n` for correct handling in launcher UI
+- **Content-Length**: Web server must include `Content-Length` parameter for launcher to correctly show download progress and game size before download
+
+## Tools for Creating Repositories
+
+### Pioza Repo Manifest Creator
+
+In the repository **Tools** folder you can find the **Pioza Repo Manifest Creator** app. It contains a GUI which validates JSON structure and helps maintain existing `reponame.json` files.
+
+<img width="1022" height="660" alt="obraz" src="https://github.com/user-attachments/assets/f694c6a1-7030-4c9e-ab57-0eca1452bf82" />
+
+
+### Pioza Game Manifest Creator
+
+In the same folder you can find the **Pioza Game Manifest Creator** app. It will help you maintain a game repository.
+
+<img width="1123" height="906" alt="obraz" src="https://github.com/user-attachments/assets/9dd46e2d-8c29-45a6-ab1e-b8bf02a5d46a" />
