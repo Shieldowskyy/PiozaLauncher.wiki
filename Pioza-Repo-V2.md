@@ -112,7 +112,7 @@ Example PixelRunner game repository can be found at:
 
 Example ready to publish tree of PixelRunner game repo:
 
-```
+```tree
 ├── game.json
 ├── Linux.zip
 ├── meta
@@ -134,6 +134,45 @@ Example ready to publish tree of PixelRunner game repo:
 - **gameURLs**: `Platform.zip` files can be hosted somewhere else if you want to host metadata on something like Cloudflare Pages (which limits max filesize to 25MB)
 - **New lines**: For new lines in description, changelog and requirements, please use `\\n` for correct handling in launcher UI
 - **Content-Length**: Web server must include `Content-Length` parameter for launcher to correctly show download progress and game size before download
+
+### Proton on Linux
+If your game only supports Windows but you want it to be available on Linux as well, you can allow it to be downloaded and run using Proton. To do this, you need to include the following information in the Platform sections:
+
+```json
+		"ExecutableNames":
+		{
+			"Windows": "FlipFlopDrift.exe",
+			"LinuxWine": "FlipFlopDrift.exe",
+			"Linux": ""
+		},
+		"ExeNamesForTracking":
+		{
+			"Windows": "FlipFlopDrift.exe",
+			"Linux": ""
+		},
+		"GameURLs":
+		{
+			"Windows": "https://storage.shieldowskyy.pl/cdn/FlipFlopDrift/",
+			"Linux": "https://storage.shieldowskyy.pl/cdn/FlipFlopDrift/"
+		},
+```
+and also below in SupportedPlatforms section
+```json
+		"SupportedPlatforms": [
+			"Windows",
+			"Linux (Wine)"
+		],
+```
+also you may need to include winetricks section for proton dependencies. It can be included in **customMeta** section like this:
+```json
+		"CustomMeta":
+		{
+			"winetricks": "vcrun2015 vcrun2017 vcrun2019 d3dx11 d3dcompiler_47 dxgi dotnet48 dinput xinput corefonts"
+		}
+```
+
+A full proton supported game.json can be found at:
+https://storage.shieldowskyy.pl/cdn/FlipFlopDrift/game.json
 
 ## Tools for Creating Repositories
 
