@@ -130,3 +130,8 @@ In the repository **Tools** folder you can find the **Pioza Repo Manifest Creato
 In the same folder you can find the **Pioza Game Manifest Creator** app. It will help you maintain a game repository.
 
 <img alt="obraz" src="https://github.com/user-attachments/assets/f478d7bd-1cd3-450c-9e58-6591e3f90ac2" />
+
+## Pioza Meta Creator
+**Pioza Meta Creator** is a tool for preparing metadata for games in Pioza Launcher. It contains all the required fields that you need to prepare before uploading media to the server. It automatically converts files to required formats and manages existing metadata.
+
+<img alt="obraz" src="https://github.com/user-attachments/assets/9af6d309-e5b5-4821-bde2-50b44cfc9c5a" />
