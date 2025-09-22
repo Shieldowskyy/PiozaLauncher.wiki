@@ -142,13 +142,11 @@ If your game only supports Windows but you want it to be available on Linux as w
 		"ExecutableNames":
 		{
 			"Windows": "FlipFlopDrift.exe",
-			"LinuxWine": "FlipFlopDrift.exe",
-			"Linux": ""
+			"LinuxWine": "FlipFlopDrift.exe"
 		},
 		"ExeNamesForTracking":
 		{
-			"Windows": "FlipFlopDrift.exe",
-			"Linux": ""
+			"Windows": "FlipFlopDrift.exe"
 		},
 		"GameURLs":
 		{
