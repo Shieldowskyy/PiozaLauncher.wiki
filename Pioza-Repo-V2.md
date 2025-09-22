@@ -54,7 +54,7 @@ Example PixelRunner game repository can be found at:
     - `screen1.jpg`
     - `screen2.jpg`
     - ...
-- **`Platform.zip`** - e.g., `Windows.zip`, file containing game files with `version.txt` in root directory (for launcher to get info about downloaded version of the game). If your game does not support Linux, you can just symlink Windows.zip to Linux.zip on webserver and launcher will automatically handle this situation.
+- **`Platform.zip`** - e.g., `Windows.zip`, file containing game files with `version.txt` in root directory (for launcher to get info about downloaded version of the game). If your game does not support Linux, you can just symlink Windows.zip to Linux.zip on webserver and launcher will automatically handle this situation based on the Proton section of game.json file.
 - **`version.txt`** - file containing latest game version to inform launcher if `Platform.zip` file needs to be downloaded. Must contain only int values! Not: `1.0.0` but rather `100`
 
 ### game.json Structure
