@@ -131,7 +131,13 @@ In the same folder you can find the **Pioza Game Manifest Creator** app. It will
 
 <img alt="obraz" src="https://github.com/user-attachments/assets/f478d7bd-1cd3-450c-9e58-6591e3f90ac2" />
 
-## Pioza Meta Creator
+### Pioza Meta Creator
 **Pioza Meta Creator** is a tool for preparing metadata for games in Pioza Launcher. It contains all the required fields that you need to prepare before uploading media to the server. It automatically converts files to required formats and manages existing metadata.
 
 <img alt="obraz" src="https://github.com/user-attachments/assets/9af6d309-e5b5-4821-bde2-50b44cfc9c5a" />
+
+### Pioza Game Package Creator
+
+**Pioza Game Package Creator** is a tool that allows you to package game archives for specific platforms. It automatically creates `version.txt` which makes updating easier, and packages `.zip` in the required *deflate* format, preventing launcher incompatibility with the package. Additionally, it detects if the correct executable file is in the directory and allows you to select the compression level.
+
+<img alt="obraz" src="https://github.com/user-attachments/assets/b3e130ce-955a-4fcb-9d69-3e048bd591bf" />
