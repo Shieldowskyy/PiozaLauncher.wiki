@@ -170,7 +170,7 @@ also you may need to include winetricks section for proton dependencies. It can 
 ```
 
 A full proton supported game.json can be found at:
-https://storage.shieldowskyy.pl/cdn/FlipFlopDrift/game.json
+https://storage.shieldowskyy.pl/cdn/SCPTheEndurance/game.json
 
 ## Tools for Creating Repositories
 
