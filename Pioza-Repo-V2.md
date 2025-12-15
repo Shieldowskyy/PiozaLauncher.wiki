@@ -157,7 +157,7 @@ If your game only supports Windows but you want it to be available on Linux as w
 			"Linux": "https://storage.shieldowskyy.pl/cdn/FlipFlopDrift/"
 		},
 ```
-and also below in SupportedPlatforms section
+and also below in SupportedPlatforms section but keep in mind that this is only UI/UX info and it makes no difference for detecting if the game is for desired platform.
 ```json
 		"SupportedPlatforms": [
 			"Windows",
