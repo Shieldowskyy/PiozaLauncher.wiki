@@ -115,7 +115,6 @@ Example ready to publish tree of PixelRunner game repo:
 
 ```tree
 ├── game.json
-├── Linux.zip
 ├── meta
 │   ├── background.jpg
 │   ├── effect.mp3
@@ -127,6 +126,9 @@ Example ready to publish tree of PixelRunner game repo:
 │       ├── screen3.jpg
 │       └── screen4.jpg
 ├── version.txt
+├── checksum-Linux.txt
+├── Linux.zip
+├── checksum-Windows.txt
 └── Windows.zip
 ```
 
