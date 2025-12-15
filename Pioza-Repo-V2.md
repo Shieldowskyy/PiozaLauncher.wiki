@@ -54,8 +54,9 @@ Example PixelRunner game repository can be found at:
     - `screen1.jpg`
     - `screen2.jpg`
     - ...
-- **`Platform.zip`** - e.g., `Windows.zip`, file containing game files with `version.txt` in root directory (for launcher to get info about downloaded version of the game). If your game does not support Linux, you can just symlink Windows.zip to Linux.zip on webserver and launcher will automatically handle this situation based on the [Proton section](https://github.com/Shieldowskyy/PiozaLauncher/wiki/Pioza-Repo-V2#proton-on-linux) of game.json file.
+- **`Platform.zip`** - e.g., `Windows.zip`, file containing game files with `version.txt` in root directory (for launcher to get info about downloaded version of the game). If your game does not support Linux, you can just symlink Windows.zip to Linux.zip on webserver and launcher will automatically handle this situation based on the [Proton section](https://github.com/Shieldowskyy/PiozaLauncher/wiki/Pioza-Repo-V2#proton-on-linux) of game.json file. **For Android, just upload whole game packed in single universal Android.apk binary!**
 - **`version.txt`** - file containing latest game version to inform launcher if `Platform.zip` file needs to be downloaded. Must contain only int values! Not: `1.0.0` but rather `100`
+- **`checksum-PlatformName.txt`** (optional but recommended) checkum file containing checksum and filename for each game file. eg. ``617ce8adf6660f00d0330a89ad7cd642  DSHrunnerGame.sh``
 
 ### game.json Structure
 
